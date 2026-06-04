@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhiya Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+.container p{
+    text-align: justify;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    radial-gradient(circle at top left,#1e3a8a,#0f172a 40%),
+    radial-gradient(circle at bottom right,#7c3aed,#0f172a 50%);
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    position:relative;
+}
+
+header h1{
+    font-size:70px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+header h3{
+    color:#38bdf8;
+    margin:15px 0;
+    font-size:28px;
+}
+
+.headline{
+    max-width:700px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+header h1{
+    font-size:50px;
+    animation:fadeIn 2s ease;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+section{
+    margin:30px 0;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.1);
+    transition:.4s;
+}
+
+section:hover{
+    transform:translateY(-5px);
+}h2{
+    color:#38bdf8;
+    font-size:30px;
+    margin-bottom:25px;
+    border:none;
+    position:relative;
+}
+
+h2::after{
+    content:'';
+    width:60px;
+    height:4px;
+    background:#38bdf8;
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    border-radius:10px;
+}
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    padding:22px;
+    border-radius:18px;
+    text-align:center;
+    transition:.4s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+    background:linear-gradient(
+    135deg,
+    rgba(56,189,248,.3),
+    rgba(124,58,237,.3)
+    );
+
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+.project{
+    margin-top:25px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,.04);
+    border-left:5px solid #38bdf8;
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 30px rgba(56,189,248,.25);
+}
+ul{
+    margin-left:20px;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0f172a;
+    margin-top:30px;
+}
+
+.profile{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:4px solid rgba(255,255,255,.2);
+    object-fit:cover;
+    transition:.5s;
+    box-shadow:
+    0 0 30px rgba(56,189,248,.5),
+    0 0 60px rgba(124,58,237,.3);
+}
+
+.profile:hover{
+    transform:scale(1.08);
+}
+
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Mobile View */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:35px;
+    }
+
+    header p{
+        font-size:18px;
+    }
+
+    section{
+        padding:20px;
+    }
+
+    .skills{
+        grid-template-columns:1fr;
+    }
+
+    .profile{
+        width:140px;
+        height:140px;
+    }
+}
+.profile-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:20px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    background:#d1d5db;
+    object-fit:cover;
+}
+.contact a{
+    display:inline-block;
+    margin-top:15px;
+    padding:14px 28px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+
+    background:linear-gradient(
+    135deg,
+    #38bdf8,
+    #7c3aed
+    );
+
+    transition:.4s;
+}
+
+.contact a:hover{
+    transform:translateY(-5px);
+}
+footer{
+    text-align:center;
+    padding:40px;
+    margin-top:40px;
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+
+    border-top:1px solid rgba(255,255,255,.1);
+}
+</style>
+
+</head>
+<body>
+<header>
+
+    <!-- Profile Image Space -->
+    <div class="profile-container">
+        <img src="santhiya.jpeg" alt="Profile Photo" class="profile">
+    </div>
+
+    <h1>Santhiya</h1>
+
+    <h3>Web Developer | Data Engineer</h3>
+
+    <p class="headline">
+        I enjoy building responsive websites,
+        managing databases and creating efficient data solutions
+    </p>
+
+</header>
+
+<div class="container">
+<section>
+
+<h2>Professional Summary</h2>
+
+<p>
+
+A highly motivated and enthusiastic Web Developer and Data Engineer with a strong passion for designing modern web applications and building efficient data solutions. Possessing a solid foundation in front-end technologies, programming languages, cloud platforms, and database systems, I am committed to developing scalable, secure, and user-friendly applications that deliver real business value.
+
+My expertise includes creating responsive websites using HTML, CSS, JavaScript, and React JS while ensuring excellent user experience across multiple devices and platforms. I have hands-on knowledge in developing interactive web interfaces, implementing dynamic functionality, and maintaining clean, reusable, and efficient code structures.
+
+In the field of Data Engineering, I have experience working with data loading, data unloading, ETL processes, cloud technologies, and data warehousing concepts. I am familiar with AWS cloud services, Snowflake data platform, Oracle databases, Linux environments, and Python programming for data processing and automation tasks. My ability to handle data extraction, transformation, validation, and loading processes enables organizations to make informed business decisions through reliable and accurate data.
+
+I am passionate about continuous learning and staying updated with the latest technologies and industry trends. My analytical thinking, problem-solving abilities, teamwork, and dedication help me adapt quickly to new challenges and contribute effectively in collaborative environments.
+
+With a combination of technical expertise and a strong commitment to professional growth, I aspire to build innovative web applications and data-driven solutions that create meaningful impact while continuously expanding my knowledge and skills in the ever-evolving technology landscape.
+
+</p>
+
+</section>
+<section>
+    <h2>Education</h2>
+
+    <h3>B.Sc Mathematics</h3>
+    <p>Indra Gandhi College,Trichy</p>
+
+    <br>
+
+    <h3>B.Ed</h3>
+    <p>S.t Joseph College,Trichy</p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill-box">HTML5</div>
+        <div class="skill-box">CSS3</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">React JS</div>
+        <div class="skill-box">Java</div>
+        <div class="skill-box">Python</div>
+        <div class="skill-box">AWS</div>
+        <div class="skill-box">Snowflake</div>
+        <div class="skill-box">Linux</div>
+        <div class="skill-box">Oracle Database</div>
+        <div class="skill-box">Data Loading</div>
+        <div class="skill-box">Data Unloading</div>
+
+    </div>
+</section>
+
+<section>
+
+    <h2>Projects</h2>
+
+    <div class="project">
+
+        <h3>Calculator Application</h3>
+
+        <p>
+            Developed a responsive calculator application using HTML, CSS and JavaScript.
+        </p>
+
+        <br>
+
+        <strong>Features:</strong>
+
+        <ul>
+            <li>Responsive Design</li>
+            <li>Basic Arithmetic Operations</li>
+            <li>User-Friendly Interface</li>
+            <li>Real-Time Calculation</li>
+        </ul>
+
+    </div>
+
+    <div class="project">
+
+        <h3>Data Loading & Data Unloading Project</h3>
+
+        <p>
+            Built a data processing solution for loading and unloading data between
+            databases and cloud platforms.
+        </p>
+
+        <br>
+
+        <strong>Responsibilities:</strong>
+
+        <ul>
+            <li>Data Extraction</li>
+            <li>Data Transformation</li>
+            <li>Data Validation</li>
+            <li>Data Loading</li>
+            <li>Performance Optimization</li>
+            <li>Error Monitoring</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Core Competencies</h2>
+
+    <ul>
+        <li>Web Development</li>
+        <li>Front-End Development</li>
+        <li>Data Engineering</li>
+        <li>ETL Development</li>
+        <li>Cloud Computing</li>
+        <li>Database Management</li>
+        <li>Data Warehousing</li>
+        <li>Problem Solving</li>
+        <li>Team Collaboration</li>
+    </ul>
+
+</section>
+
+<section class="contact">
+
+    <h2>Contact Information</h2>
+
+    <p><strong>Email:</strong> sandydheenan@gmail.com</p>
+
+    <p><strong>Phone:</strong> +91 6374617466</p>
+
+    <p><strong>Location:</strong> Chennai,Tamil Nadu</p>
+
+  <p>
+    <strong>LinkedIn:</strong><br>
+
+    <a href="https://www.linkedin.com/in/sandhiya-pravin-kumar-265389407"
+       target="_blank">
+       🔗 View LinkedIn Profile
+    </a>
+</p>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Santhiya | Web Developer & Data Engineer</p>
+</footer>
+
+</body>
+</html>
